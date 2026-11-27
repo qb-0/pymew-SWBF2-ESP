@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+config.ini
+imgui.ini
+swbf2_*.png
+AGENTS.md
+RE/
+tests/
+requirements.txt
