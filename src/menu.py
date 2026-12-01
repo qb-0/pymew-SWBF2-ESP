@@ -186,12 +186,12 @@ class Menu:
     def _esp_tab(self, esp: EspSettings) -> None:
         self._section("Visibility")
         esp.enabled, esp.bones = self._check_row(
-            ("Enable ESP", esp.enabled, "Master switch (F1)"),
+            ("Enable ESP", esp.enabled, "Master switch"),
             ("Bones", esp.bones, "Draw skeleton"),
         )
         esp.show_vehicles, esp.snaplines = self._check_row(
-            ("Vehicle ESP", esp.show_vehicles, "Draw occupants at the vehicle position (F4)"),
-            ("Snaplines", esp.snaplines, "Line from the screen centre to each box (F3)"),
+            ("Vehicle ESP", esp.show_vehicles, "Draw occupants at the vehicle position"),
+            ("Snaplines", esp.snaplines, "Line from the screen centre to each box"),
         )
         esp.show_teammates = self._check("Teammates", esp.show_teammates, "Also draw players on your team")
 
@@ -224,7 +224,7 @@ class Menu:
     def _aim_tab(self, aim: AimbotSettings) -> None:
         self._section("Controller")
         aim.enabled, aim.disable_in_vehicle = self._check_row(
-            ("Enable aimbot", aim.enabled, "Hold the aim key to steer (F2)"),
+            ("Enable aimbot", aim.enabled, "Hold the aim key to steer"),
             ("Deactivate in vehicle", aim.disable_in_vehicle, "Stop steering while you drive"),
         )
 
